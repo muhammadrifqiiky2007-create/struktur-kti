@@ -1,0 +1,6 @@
+{
+  "name": "KTI Informatika — Modul & Structure Checker",
+  "description": "Web-Based Learning Module, Structure Checker Proposal & Makalah, serta Kuis Interaktif untuk Materi Karya Tulis Ilmiah Mahasiswa Informatika.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
