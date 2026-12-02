@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StrukturKTI - Modul Belajar Karya Tulis Ilmiah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#beranda" class="brand">Struktur<span>KTI</span></a>
+    <nav>
+      <a href="#materi">Materi</a>
+      <a href="#checker">Checker</a>
+      <a href="#kuis">Kuis</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="beranda" class="hero">
+      <p class="tag">Modul Belajar Mahasiswa Informatika</p>
+      <h1>Pahami Struktur Proposal &amp; Makalah, Lalu Uji Naskahmu</h1>
+      <p>Ringkasan 3 materi, checker struktur otomatis, dan kuis interaktif dalam satu halaman.</p>
+      <div class="cards3">
+        <a class="card" href="#materi"><b>Materi 1</b>Struktur Proposal Penelitian</a>
+        <a class="card" href="#materi"><b>Materi 2</b>Struktur Proposal Bisnis, Proyek, dan Kegiatan</a>
+        <a class="card" href="#materi"><b>Materi 3</b>Struktur Makalah</a>
+      </div>
+    </section>
+
+    <section id="materi">
+      <h2>Ringkasan Materi</h2>
+      <div id="tabs" class="tabs" role="tablist"></div>
+      <div id="materiPanel" class="panel"></div>
+    </section>
+
+    <section id="checker">
+      <h2>Checker Struktur</h2>
+      <p class="muted">Tempel kerangka (daftar isi/judul bab) atau isi naskahmu, pilih jenisnya, lalu klik Periksa. Checker mencari kata kunci setiap bagian wajib.</p>
+      <div class="panel">
+        <label for="jenis">Jenis naskah</label>
+        <select id="jenis"></select>
+        <label for="teks">Kerangka / isi naskah</label>
+        <textarea id="teks" rows="9" placeholder="Contoh: BAB I PENDAHULUAN - Latar Belakang - Rumusan Masalah ..."></textarea>
+        <div class="row">
+          <button id="btnCek" class="btn">Periksa</button>
+          <button id="btnContoh" class="btn ghost">Isi contoh</button>
+          <button id="btnReset" class="btn ghost">Bersihkan</button>
+        </div>
+        <div id="hasil" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="kuis">
+      <h2>Kuis Interaktif</h2>
+      <div id="kuisBox" class="panel"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyek Kreatif Karya Tulis Ilmiah - Produk Web / Aplikasi Mini<br>
+    Dibuat oleh: <b>Muhammad Rifqi Fathurahman</b> - NIM <b>256250113   </b></p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
