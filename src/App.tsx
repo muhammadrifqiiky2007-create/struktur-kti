@@ -4,7 +4,6 @@ import HeroSection from './components/HeroSection';
 import InteractiveQuiz from './components/InteractiveQuiz';
 import MateriExplorer from './components/MateriExplorer';
 import Navbar from './components/Navbar';
-import OralDefensePrep from './components/OralDefensePrep';
 import StructureChecker from './components/StructureChecker';
 import { CHECKER_PRESETS } from './data/checkerRules';
 import { DocumentTypeId, MateriId } from './types/academic';
@@ -78,7 +77,6 @@ export default function App() {
 
         <InteractiveQuiz />
 
-        <OralDefensePrep />
       </main>
 
       <Footer onNavigate={handleNavigate} />
